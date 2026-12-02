@@ -5,11 +5,10 @@ class Solution:
 
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-        for i, ival in enumerate(nums):
-            for j, jval in enumerate(nums):
-                if i == j:
-                    continue
-                if ival + jval == target:
-                    return([i, j])
-                    exit()
+        hashmap = {}
+        for i, num in enumerate(nums):
+            complement = target - num
+            if complement in hashmap:
+                return([hashmap[complement], i])
+            hashmap[num] = i
 
