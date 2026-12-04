@@ -9,7 +9,7 @@ class Solution:
 
         preifx_map = {0:1}
 
-        for num in nums:
+        for i, num in enumerate(nums):
             preSum += num
             tg = preSum - k
 
