@@ -11,5 +11,5 @@ class Solution:
             comp.append(i+1)
             i += 1
 
-        notComm = list(set(nums) ^ set(comp))     
+        notComm = list(set(comp) - set(nums))     
         return notComm  
